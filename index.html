@@ -42,9 +42,36 @@ h3{font-size:19px;font-weight:600}
 .brand{display:flex;align-items:center;gap:10px;font:600 17px Poppins,sans-serif;text-decoration:none}
 .tile{position:relative;width:30px;height:30px;border-radius:8px;background:#1768b4;display:grid;place-items:center;font:700 13px Poppins,sans-serif;color:#fff;flex:none}
 .tile::after{content:"";position:absolute;right:-3px;top:-3px;width:10px;height:10px;border-radius:50%;background:#e0742f;border:2px solid var(--navy)}
-.menu{display:flex;gap:4px;flex-wrap:wrap}
-.menu a{padding:8px 12px;border-radius:8px;text-decoration:none;font-size:15px;color:#c3cede}
-.menu a:hover,.menu a.on{background:#1d293c;color:#fff}
+.ver{font:500 12px Inter,sans-serif;color:#9fb0c8;border:1px solid #2d3d5a;border-radius:6px;padding:1px 7px}
+.menu{display:flex;align-items:center;gap:2px;flex-wrap:wrap}
+.menu a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;text-decoration:none;font:500 15px Inter,sans-serif;color:#c3cede;border-bottom:2px solid transparent}
+.menu a svg{width:18px;height:18px;flex:none;fill:none;stroke:var(--ic);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.menu a:hover{color:#fff}
+.menu a.on{color:#4ea6ef;border-bottom-color:#4ea6ef}
+.menu a.cta{margin-left:10px;border:0;border-radius:9px;background:#1768b4;color:#fff;padding:0 16px;font-weight:600}
+.menu a.cta svg{stroke:#fff}
+.menu a.cta:hover{background:#1b78cf}
+.menu a.cta.on{color:#fff}
+/* hero window tabs */
+.tabs2{display:flex;gap:2px;padding:0 10px;background:#111926;border-bottom:1px solid #1f2a3d}
+.tabs2 button{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:0 12px;background:none;border:0;border-bottom:2px solid transparent;color:#aebbd0;font:500 14px Inter,sans-serif;cursor:pointer}
+.tabs2 button svg{width:16px;height:16px;fill:none;stroke:var(--ic);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabs2 button[aria-selected=true]{color:#4ea6ef;border-bottom-color:#4ea6ef}
+.tabs2 button:hover{color:#fff}
+.tabs2 .cnt{margin-left:auto;align-self:center;font-size:12px;color:#7f90aa}
+.scr{padding:12px;display:grid;gap:10px}
+.scr .shot{border-color:#e0742f;border-width:2px}
+.scr .shot img{aspect-ratio:16/9.5;object-fit:cover;object-position:top}
+.scap{display:flex;gap:12px;align-items:start;justify-content:space-between}
+.scap p{margin:0;font-size:13px;color:#aebbd0;line-height:1.5}
+.scap b{display:block;color:#fff;font:600 14px Poppins,sans-serif}
+.arw{display:flex;gap:6px;flex:none}
+.arw button{width:36px;height:36px;border-radius:8px;border:1px solid #2d3d5a;background:#172131;color:#fff;font-size:18px;cursor:pointer}
+.arw button:hover{background:#22304a}
+.dots{display:flex;gap:6px}
+.dots button{width:44px;height:28px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.dots button::before{content:"";width:100%;height:4px;border-radius:2px;background:#2a3a57}
+.dots button[aria-current=true]::before{background:#e0742f}
 /* hero */
 .hero{background:var(--navy);color:#eef3fa;padding-top:clamp(36px,5vw,72px)}
 .hgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);align-items:center}
@@ -153,24 +180,14 @@ footer{background:#0a0e14;color:#8394ad;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .shot{display:block;width:100%;border-radius:10px;border:1px solid #2a3a57;cursor:zoom-in;padding:0;background:none}
 .shot img{display:block;width:100%;height:auto;border-radius:9px}
-.gal{background:var(--navy);color:#eef3fa}
-.gal .lead{color:#b8c5d8}
-.gal .kick{color:#7fbcf2}
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,820px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;margin-top:28px;scrollbar-color:#2a3a57 transparent}
-.rail figure{margin:0;scroll-snap-align:start;min-width:0}
-.rail figcaption{margin-top:12px;color:#b8c5d8;font-size:15px;max-width:68ch}
-.rail figcaption b{display:block;color:#fff;font:600 17px Poppins,sans-serif;margin-bottom:2px}
-.ctl{display:flex;gap:10px;align-items:center}
-.ctl button{width:46px;height:46px;border-radius:10px;border:1px solid #3a4a66;background:#172131;color:#fff;font-size:20px;cursor:pointer}
-.ctl button:hover{background:#22304a}
-.ctl span{font-size:14px;color:#9fb0c8;min-width:4em;font-variant-numeric:tabular-nums}
 dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1600px);width:100%}
 dialog::backdrop{background:#05080dee}
 dialog img{display:block;width:100%;height:auto;border-radius:10px}
 dialog p{color:#dbe4f0;text-align:center;margin:10px 0 0}
 dialog button{position:fixed;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:1px solid #3a4a66;background:#172131;color:#fff;font-size:22px;cursor:pointer}
 @media(max-width:900px){.hgrid,.feat,.cols{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.rail{grid-auto-columns:90%}.menu a{padding:8px 9px;font-size:14px}.body{grid-template-columns:1fr}.sheet{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid #1f2a3d}.sheet li{flex:0 0 150px}.stats{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.tl li{grid-template-columns:22px minmax(0,1fr)}.tl .when{grid-column:2;text-align:left;order:-1}.tl .dot{grid-row:1/3;grid-column:1}.tl .dot::before{left:10px}.tl .dot::after{left:3px}.tl .what{grid-column:2}.flow{grid-template-columns:1fr}}
+@media(max-width:760px){.ver{display:none}.menu a{padding:0 9px;font-size:14px}.menu a.cta{margin-left:4px}}
+@media(max-width:600px){.menu{width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -4px}.menu a{flex:none;padding:0 10px}.menu a.cta{margin-left:auto}.tabs2 .cnt{display:none}.body{grid-template-columns:1fr}.sheet{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid #1f2a3d}.sheet li{flex:0 0 150px}.stats{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.tl li{grid-template-columns:22px minmax(0,1fr)}.tl .when{grid-column:2;text-align:left;order:-1}.tl .dot{grid-row:1/3;grid-column:1}.tl .dot::before{left:10px}.tl .dot::after{left:3px}.tl .what{grid-column:2}.flow{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -178,9 +195,9 @@ dialog button{position:fixed;top:14px;right:14px;width:46px;height:46px;border-r
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="#hero"><span class="tile">RB</span>Ruel Badua</a>
+    <a class="brand" href="#hero"><span class="tile">RB</span>Ruel Badua <span class="ver">IT &amp; Software</span></a>
     <div class="menu">
-      <a href="#work">Work</a><a href="#screens">Screens</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#timeline">Timeline</a><a href="#contact">Contact</a>
+      <a href="#work"><svg viewBox="0 0 24 24" style="--ic:#4ea6ef" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>Portfolio</span></a><a href="#skills"><svg viewBox="0 0 24 24" style="--ic:#5fd08a" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L13 18l-3 3-4-4 3-3z"/><path d="M4 20l2-2"/></svg><span>Expertise</span></a><a href="#about"><svg viewBox="0 0 24 24" style="--ic:#b48cf2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>About</span></a><a href="#timeline"><svg viewBox="0 0 24 24" style="--ic:#f08a4b" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg><span>Experience</span></a><a class="cta" href="#contact"><svg viewBox="0 0 24 24" style="--ic:#fff" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a>
     </div>
   </div>
 </nav>
@@ -202,7 +219,12 @@ dialog button{position:fixed;top:14px;right:14px;width:46px;height:46px;border-r
       <div>
         <div class="app" aria-label="CueDeck operator window, running a sample Sunday service">
           <div class="bar"><span class="tile">C</span><b>CueDeck</b><span>Sunday Service</span><span class="live"><i></i>Live</span></div>
-          <div class="body">
+          <div class="tabs2" role="tablist" aria-label="CueDeck demo">
+            <button type="button" role="tab" id="t-svc" aria-selected="true" aria-controls="p-svc"><svg viewBox="0 0 24 24" style="--ic:#5fd08a" aria-hidden="true"><path d="M4 6h10M4 12h10M4 18h7M17 14l4 3-4 3z"/></svg>Service</button>
+            <button type="button" role="tab" id="t-scr" aria-selected="false" aria-controls="p-scr"><svg viewBox="0 0 24 24" style="--ic:#4ea6ef" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Screens</button>
+            <span class="cnt" id="tcnt">Sample service</span>
+          </div>
+          <div class="body" id="p-svc" role="tabpanel" aria-labelledby="t-svc">
             <ol class="sheet" id="sheet"></ol>
             <div class="outs">
               <div class="lab"><span>Audience screen</span><span id="pos"></span></div>
@@ -213,9 +235,14 @@ dialog button{position:fixed;top:14px;right:14px;width:46px;height:46px;border-r
               </div>
             </div>
           </div>
+          <div class="scr" id="p-scr" role="tabpanel" aria-labelledby="t-scr" hidden>
+            <button class="shot" type="button" id="sbtn" data-i="0"><img id="simg" src="img/cuedeck-live.webp" width="1600" height="949" alt=""></button>
+            <div class="scap"><p id="stxt"></p><div class="arw"><button type="button" id="sprev" aria-label="Previous screen">‹</button><button type="button" id="snext" aria-label="Next screen">›</button></div></div>
+            <div class="dots" id="sdots"></div>
+          </div>
           <div class="foot"><kbd>Space</kbd> next cue <kbd>B</kbd> black <span class="clock" id="clock">00:00</span></div>
         </div>
-        <p class="note">CueDeck, my own app, recreated live in this page with sample content. Real screenshots are under Screens.</p>
+        <p class="note">CueDeck, my own app. Service plays a sample service; Screens shows real screenshots, click one to enlarge.</p>
       </div>
     </div>
     <div class="stats">
@@ -262,15 +289,6 @@ dialog button{position:fixed;top:14px;right:14px;width:46px;height:46px;border-r
   </div>
 </section>
 
-<section class="band gal" id="screens">
-  <div class="wrap">
-    <div class="head" style="margin-bottom:0">
-      <div><p class="kick">Inside CueDeck</p><h2>Real screens from the app</h2><p class="lead">Built for the booth: dark, calm and readable, with the next action always one click away.</p></div>
-      <div class="ctl"><button type="button" id="prev" aria-label="Previous screenshot">‹</button><span id="count" aria-live="polite"></span><button type="button" id="nxt" aria-label="Next screenshot">›</button></div>
-    </div>
-    <div class="rail" id="rail" tabindex="0" aria-label="CueDeck screenshots"></div>
-  </div>
-</section>
 <dialog id="zoom" aria-label="Screenshot"><button type="button" id="zclose" aria-label="Close">×</button><img id="zimg" alt=""><p id="zcap"></p></dialog>
 
 <section class="band alt" id="skills">
@@ -340,7 +358,7 @@ dialog button{position:fixed;top:14px;right:14px;width:46px;height:46px;border-r
 {
 /* ===== EDIT YOUR CONTENT HERE ===== */
 const CONFIG = {
-  email: 'itpro.bhadz@gmail.com',            // your public email address
+  email: 'ruel@example.com',            // your public email address
   social: [                              // leave url '' to hide a link
     ['GitHub', ''], ['LinkedIn', ''], ['Facebook', '']
   ],
@@ -444,18 +462,31 @@ $('tabs').addEventListener('click', (e) => {
   drawSkills()
 })
 
-/* screenshots */
-const rail = $('rail')
-rail.innerHTML = SHOTS.map(([f, t, c], i) => `<figure><button class="shot" type="button" data-i="${i}"><img src="img/${esc(f)}" alt="CueDeck: ${esc(t)}" loading="lazy" width="1600" height="900"></button><figcaption><b>${esc(t)}</b>${esc(c)}</figcaption></figure>`).join('')
-const figs = [...rail.children]
-let at = 0
-const go = (i) => { at = Math.max(0, Math.min(figs.length - 1, i)); rail.scrollTo({ left: figs[at].offsetLeft - rail.offsetLeft, behavior: still ? 'auto' : 'smooth' }) }
-const sync = () => { let best = 0, d = 1e9; figs.forEach((f, i) => { const x = Math.abs(f.offsetLeft - rail.offsetLeft - rail.scrollLeft); if (x < d) { d = x; best = i } }); at = best; $('count').textContent = `${at + 1} / ${figs.length}` }
-sync()
-rail.addEventListener('scroll', sync, { passive: true })
-$('prev').addEventListener('click', () => go(at - 1))
-$('nxt').addEventListener('click', () => go(at + 1))
-rail.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); go(at + 1) } if (e.key === 'ArrowLeft') { e.preventDefault(); go(at - 1) } })
+/* hero tabs: Service demo and real Screens */
+let si = 0, tab = 'svc', auto = !still
+const drawShot = () => {
+  const [f, t, c] = SHOTS[si]
+  $('simg').src = 'img/' + f; $('simg').alt = 'CueDeck: ' + t; $('sbtn').dataset.i = si
+  $('stxt').innerHTML = `<b>${esc(t)}</b>${esc(c)}`
+  $('sdots').innerHTML = SHOTS.map((x, i) => `<button type="button" data-d="${i}" aria-label="${esc(x[1])}" aria-current="${i === si}"></button>`).join('')
+  if (tab === 'scr') $('tcnt').textContent = `Screen ${si + 1} of ${SHOTS.length}`
+}
+const step = (d) => { si = (si + d + SHOTS.length) % SHOTS.length; drawShot() }
+const setTab = (t) => {
+  tab = t
+  $('t-svc').setAttribute('aria-selected', t === 'svc'); $('t-scr').setAttribute('aria-selected', t === 'scr')
+  $('p-svc').hidden = t !== 'svc'; $('p-scr').hidden = t !== 'scr'
+  $('tcnt').textContent = t === 'svc' ? 'Sample service' : `Screen ${si + 1} of ${SHOTS.length}`
+}
+drawShot()
+$('t-svc').addEventListener('click', () => setTab('svc'))
+$('t-scr').addEventListener('click', () => setTab('scr'))
+$('sprev').addEventListener('click', () => { auto = false; step(-1) })
+$('snext').addEventListener('click', () => { auto = false; step(1) })
+$('sdots').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; auto = false; si = +b.dataset.d; drawShot() })
+$('p-scr').addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { auto = false; step(1) } if (e.key === 'ArrowLeft') { auto = false; step(-1) } })
+SHOTS.forEach(([f]) => { const im = new Image(); im.src = 'img/' + f })
+setInterval(() => { if (auto && tab === 'scr' && !document.hidden) step(1) }, 5000)
 const zoom = $('zoom')
 document.addEventListener('click', (e) => {
   const b = e.target.closest('.shot'); if (!b) return
