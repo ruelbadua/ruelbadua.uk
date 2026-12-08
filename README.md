@@ -1,6 +1,6 @@
 # Ruel Guieb Badua — Portfolio
 
-One-file static website (`index.html`). No build step: open it in a browser, or upload it to any static host
+Static website: `index.html`, `js/logos.js` (technology logos) and `img/` (CueDeck screenshots). No build step: open it in a browser, or upload it to any static host
 (GitHub Pages, Netlify, Vercel, Cloudflare Pages, Firebase Hosting).
 
 ## Design plan
@@ -19,7 +19,7 @@ All content you'll change is in one block near the bottom of `index.html`, betwe
 | What | Where |
 |---|---|
 | Your email, GitHub/LinkedIn/Facebook links, CueDeck link | `CONFIG` |
-| Project cards (title, text, tags, **link URL**, link label) | `PROJECTS` — add a row per project; more than 3 shows a "Show all projects" button |
+| Project cards (status, title, text, tags, **Visit Website URL**, icon) | `GROUPS` — leave the URL '' to show "Request a demo" instead |
 | Skills and their category | `SKILLS` |
 | Jobs and dates | `TIMELINE` |
 
