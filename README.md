@@ -45,8 +45,8 @@ Then on GitHub: Settings › Pages › Source: *Deploy from a branch* › `main`
 Your site appears at `https://YOUR-USERNAME.github.io/YOUR-REPO/`.
 
 ## Logo
-The rbg mark: a circle drawn as a G with a lowercase r and b inside (Ruel Guieb Badua), in a blue-to-green gradient.
-Colours: `#1f7ae0` → `#16b07a` on light backgrounds, `#58a9ff` → `#3ddc97` on dark. Files in `brand/`:
-`logo-mark.svg` (light backgrounds), `logo-mark-dark-bg.svg` (dark backgrounds), `logo-circle.svg` (navy badge),
-`logo-lockup-*.svg` (mark + name), `logo-mono-*.svg` (one colour), `favicon.svg`, `favicon-32.png`,
-`apple-touch-icon.png`, `logo-512.png`, `og-image.png` (link previews), `brand-sheet.png` (guide).
+The RBG monogram (Ruel Guieb Badua): a G drawn as a circle with a lowercase r and b inside.
+Colours: the G is `#1E88D9`; the r and b blend `#1D4ED8` → `#0891B2` → `#10B981`. Files in `brand/`:
+`logo-mark.svg` (main), `logo-circle-*.svg` (on a white or navy circle), `logo-lockup-*.svg` (mark + name),
+`logo-mono-*.svg` (one colour), `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `logo-512.png`,
+`og-image.png` (link previews), `brand-sheet.png` (guide).
