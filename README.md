@@ -43,3 +43,10 @@ git push -u origin main
 ```
 Then on GitHub: Settings › Pages › Source: *Deploy from a branch* › `main` / root.
 Your site appears at `https://YOUR-USERNAME.github.io/YOUR-REPO/`.
+
+## Logo
+The rbg mark: a circle drawn as a G with a lowercase r and b inside (Ruel Guieb Badua), in a blue-to-green gradient.
+Colours: `#1f7ae0` → `#16b07a` on light backgrounds, `#58a9ff` → `#3ddc97` on dark. Files in `brand/`:
+`logo-mark.svg` (light backgrounds), `logo-mark-dark-bg.svg` (dark backgrounds), `logo-circle.svg` (navy badge),
+`logo-lockup-*.svg` (mark + name), `logo-mono-*.svg` (one colour), `favicon.svg`, `favicon-32.png`,
+`apple-touch-icon.png`, `logo-512.png`, `og-image.png` (link previews), `brand-sheet.png` (guide).
