@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ruel Guieb Badua</title>
-<meta name="description" content="Ruel Guieb Badua, IT professional and software and web developer. Builder of CueDeck, offline presentation software for live church services.">
+<meta name="description" content="Ruel Guieb Badua, IT professional and software and web developer. Builder of LeurCast, offline presentation software for live church services.">
 <meta name="theme-color" content="#0f141c">
 <link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ruel Guieb Badua: IT Professional &amp; Software and Web Developer">
-<meta property="og:description" content="Builder of CueDeck, offline presentation software for live church services.">
+<meta property="og:description" content="Builder of LeurCast, offline presentation software for live church services.">
 <meta property="og:image" content="brand/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,10 +19,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a developer's personal site, confident, calm and polished
-   IDEA the site runs like CueDeck: tabbed navigation, a live operator window, cue-orange highlights
-   PICTURE the CueDeck window in the hero, opening on real screenshots, with a sample service tab beside them
-   COLOUR CueDeck navy stage #0f141c, tile blue #1768b4, cue orange #e0742f; white bands below, navy at night
-   TYPE Poppins (the CueDeck wordmark face) + Inter
+   IDEA the site runs like LeurCast: tabbed navigation, a live operator window, cue-orange highlights
+   PICTURE the LeurCast window in the hero, opening on real screenshots, with a sample service tab beside them
+   COLOUR LeurCast navy stage #0f141c, tile blue #1768b4, cue orange #e0742f; white bands below, navy at night
+   TYPE Poppins (the LeurCast wordmark face) + Inter
    LAYOUT laptop: pitch left, window right; tablet and phone: pitch, window, stats, with a slide-down menu */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1118);--ink:light-dark(#121722,#e8edf5);--mute:light-dark(#566173,#9aa7ba);--line:light-dark(#dfe4ec,#243044);--soft:light-dark(#f3f6fa,#111823);--card:light-dark(#ffffff,#121a26);--tint:light-dark(#eaf2fb,#16243a);--blue:light-dark(#1768b4,#4ea6ef);--orange:light-dark(#c95f22,#f08a4b);--navy:#0f141c;--navy2:#172131;--shadow:light-dark(0 18px 40px -24px #1a2b4a59,0 18px 40px -20px #000)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -105,11 +105,12 @@ h3{font-size:19px;font-weight:600}
 .chips li:hover{border-color:#4ea6ef;transform:translateY(-2px)}
 .chips .ic{width:16px;height:16px;color:#4ea6ef}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-/* CueDeck window */
+/* LeurCast window */
 .app{background:#0a0e14;border:1px solid #2a3850;border-radius:16px;overflow:hidden;box-shadow:0 40px 80px -36px #000,0 0 0 1px #ffffff08 inset;transform:perspective(1400px) rotateY(-4deg) rotateX(2deg);transition:transform .6s}
 .app:hover{transform:none}
 .bar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#141c29;border-bottom:1px solid #243049;font-size:13px;color:#9fb0c8}
 .bar .tile{width:24px;height:24px;border-radius:7px;font-size:11px}.bar .tile::after{width:8px;height:8px;border-color:#141c29}
+.bar .lcm{display:grid;place-items:center;width:24px;height:24px}
 .bar b{color:#e8eef7;font:600 14px Poppins,sans-serif}
 .live{margin-left:auto;display:flex;align-items:center;gap:6px;font-weight:600;color:#ffb184;white-space:nowrap}
 .live i{width:8px;height:8px;border-radius:50%;background:#e0742f;animation:pingo 2s infinite}
@@ -335,15 +336,15 @@ dialog img{display:block;width:100%;height:auto;border-radius:12px;max-height:80
         </div>
       </div>
       <div class="rv" style="--d:.15s">
-        <div class="app" aria-label="CueDeck window: real screenshots and a sample service">
-          <div class="bar"><span class="tile">C</span><b>CueDeck</b><span>Sunday Service</span><span class="live"><i></i>Live</span></div>
-          <div class="tabs2" role="tablist" aria-label="CueDeck demo">
+        <div class="app" aria-label="LeurCast window: real screenshots and a sample service">
+          <div class="bar"><span class="lcm"><svg viewBox="0 0 388 310" aria-hidden="true" style="width:22px;height:auto"><g fill="none" stroke="#3AA0EE" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"><path d="M30 30V200A80 80 0 0 0 110 280H255"/><path d="M357.39 83.30A125 125 0 1 0 357.39 226.70"/></g><circle cx="362" cy="155" r="26" fill="#F08A4B"/></svg></span><b>LeurCast</b><span>Saturday Service</span><span class="live"><i></i>Live</span></div>
+          <div class="tabs2" role="tablist" aria-label="LeurCast demo">
             <button type="button" role="tab" id="t-scr" aria-selected="true" aria-controls="p-scr" style="--c:#4ea6ef"><i data-ic="image"></i>Screens</button>
             <button type="button" role="tab" id="t-svc" aria-selected="false" aria-controls="p-svc" style="--c:#5fd08a"><i data-ic="list"></i>Service</button>
             <span class="cnt" id="tcnt"></span>
           </div>
           <div class="scr" id="p-scr" role="tabpanel" aria-labelledby="t-scr" tabindex="0">
-            <button class="shot" type="button" id="sbtn" data-i="0"><img id="simg" src="img/cuedeck-live.webp" width="1600" height="949" alt=""><span class="zm"><i data-ic="zoom"></i>Enlarge</span></button>
+            <button class="shot" type="button" id="sbtn" data-i="0"><img id="simg" src="img/leurcast-service.webp" width="1600" height="940" alt=""><span class="zm"><i data-ic="zoom"></i>Enlarge</span></button>
             <div class="scap"><p id="stxt"></p><div class="arw"><button type="button" id="sprev" aria-label="Previous screen"><i data-ic="left"></i></button><button type="button" id="snext" aria-label="Next screen"><i data-ic="right"></i></button></div></div>
             <div class="dots" id="sdots"></div>
           </div>
@@ -360,7 +361,7 @@ dialog img{display:block;width:100%;height:auto;border-radius:12px;max-height:80
           </div>
           <div class="foot"><kbd>Space</kbd> next cue <kbd>B</kbd> black <span class="clock" id="clock">00:00</span></div>
         </div>
-        <p class="note"><i data-ic="info"></i>CueDeck, my own app. Screens shows real screenshots (click to enlarge); Service plays a sample service.</p>
+        <p class="note"><i data-ic="info"></i>LeurCast, my own app. Screens shows real screenshots (click to enlarge); Service plays a sample service.</p>
       </div>
     </div>
     <div class="stats" id="stats"></div>
@@ -376,7 +377,7 @@ dialog img{display:block;width:100%;height:auto;border-radius:12px;max-height:80
 
     <article class="feat rv">
       <div class="art">
-        <button class="shot" type="button" data-i="0"><img src="img/cuedeck-live.webp" width="1600" height="949" alt="CueDeck in Service mode with a countdown live on the audience screen" loading="lazy"><span class="zm"><i data-ic="zoom"></i>Enlarge</span></button>
+        <button class="shot" type="button" data-i="0"><img src="img/leurcast-service.webp" width="1600" height="940" alt="LeurCast service order with a slide live on the audience screen" loading="lazy"><span class="zm"><i data-ic="zoom"></i>Enlarge</span></button>
         <div class="plans">
           <div class="plan" style="--c:#4ea6ef"><b><i data-ic="check"></i>Free</b>The whole service, for good</div>
           <div class="plan" style="--c:#f08a4b"><b><i data-ic="layers"></i>Pro</b>Second screen, macros, MIDI</div>
@@ -384,7 +385,7 @@ dialog img{display:block;width:100%;height:auto;border-radius:12px;max-height:80
         </div>
       </div>
       <div class="txt">
-        <div class="ptop"><span class="plogo" style="--c1:#2a86dc;--c2:#1768b4"><i data-ic="present"></i></span><div><span class="status" style="--c:var(--orange)">Active development</span><h3 style="font-size:clamp(24px,2.6vw,30px);margin-top:4px">CueDeck</h3></div></div>
+        <div class="ptop"><span class="plogo" style="--c1:#2a86dc;--c2:#1768b4"><svg viewBox="0 0 388 310" aria-hidden="true" style="width:28px;height:auto"><g fill="none" stroke="#ffffff" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"><path d="M30 30V200A80 80 0 0 0 110 280H255"/><path d="M357.39 83.30A125 125 0 1 0 357.39 226.70"/></g><circle cx="362" cy="155" r="26" fill="#F08A4B"/></svg></span><div><span class="status" style="--c:var(--orange)">Active development</span><h3 style="font-size:clamp(24px,2.6vw,30px);margin-top:4px">LeurCast</h3></div></div>
         <p>Presentation software for live church services. The operator works from one run sheet of songs, scripture, slides and media; the audience screen stays clean, and the band reads chords and notes on the stage display.</p>
         <ul class="ticks">
           <li><i data-ic="music"></i><span>Songs with chords and transposing, scripture in every Bible format, PowerPoint and PDF import</span></li>
@@ -394,7 +395,7 @@ dialog img{display:block;width:100%;height:auto;border-radius:12px;max-height:80
         </ul>
         <ul class="tags"><li>#Electron</li><li>#Node.js</li><li>#JavaScript</li><li>#Offline-first</li></ul>
         <div class="acts">
-          <a class="btn b1" id="cuedeck-link" href="https://cuedeck.badua.uk" target="_blank" rel="noopener"><i data-ic="globe"></i>Visit Website<i data-ic="ext" class="mv"></i></a>
+          <a class="btn b1" id="leurcast-link" href="https://leurcast.badua.uk/" target="_blank" rel="noopener"><i data-ic="globe"></i>Visit Website<i data-ic="ext" class="mv"></i></a>
           <a class="btn b3" href="#contact"><i data-ic="play"></i>Ask for a demo</a>
         </div>
       </div>
@@ -431,7 +432,7 @@ dialog img{display:block;width:100%;height:auto;border-radius:12px;max-height:80
       </div>
       <div class="prose rv" style="--d:.1s">
         <p>I'm Ruel Guieb Badua, an Information Technology professional and software developer. Years of keeping systems running taught me what users actually go through, and I build with that in mind: clear screens, sensible defaults, and nothing that breaks when the Wi-Fi does.</p>
-        <p>The project I'm proudest of is CueDeck. It started with a simple question from the tech booth: why does running a service need three apps, an internet connection and a subscription? CueDeck answers with one offline app that covers songs, scripture, slides, media, the stage display and a phone remote, free for every church, with Pro and Studio for teams that stream and automate.</p>
+        <p>The project I'm proudest of is LeurCast. It started with a simple question from the tech booth: why does running a service need three apps, an internet connection and a subscription? LeurCast answers with one offline app that covers songs, scripture, slides, media, the stage display and a phone remote, free for every church, with Pro and Studio for teams that stream and automate.</p>
         <p>Building it pushed me into every layer at once: desktop architecture, multi-screen output, licensing cryptography, file formats and the small details that keep a volunteer calm on a Sunday morning. I use AI tools daily to move faster, and I still read every line before it ships.</p>
       </div>
     </div>
@@ -459,7 +460,7 @@ dialog img{display:block;width:100%;height:auto;border-radius:12px;max-height:80
     <div class="rv">
       <p class="kick"><i data-ic="mail"></i>Get in touch</p>
       <h2>Have a project or a booth that needs help?</h2>
-      <p class="lead">I'm glad to talk about custom software, desktop and web apps, IT support, or setting up CueDeck for your church. Send a message and I'll reply by email.</p>
+      <p class="lead">I'm glad to talk about custom software, desktop and web apps, IT support, or setting up LeurCast for your church. Send a message and I'll reply by email.</p>
       <ul class="info">
         <li><i data-ic="mail" style="--c:#4ea6ef"></i><div><small>Email</small><a id="mail" href="#"></a></div><button class="copy" type="button" id="copy"><i data-ic="copy"></i><span>Copy</span></button></li>
         <li><i data-ic="clock" style="--c:#f08a4b"></i><div><small>Response time</small><strong>Usually within a day or two</strong></div></li>
@@ -481,7 +482,7 @@ dialog img{display:block;width:100%;height:auto;border-radius:12px;max-height:80
 <footer>
   <div class="wrap">
     <div class="fgrid">
-      <div><a class="brand" href="#hero" style="color:#fff"><svg class="mark" width="42" height="42" viewBox="0 0 512 512" aria-hidden="true"><use href="#rbg"/></svg>Ruel Guieb Badua</a><p>IT professional and software and web developer. Builder of CueDeck.</p></div>
+      <div><a class="brand" href="#hero" style="color:#fff"><svg class="mark" width="42" height="42" viewBox="0 0 512 512" aria-hidden="true"><use href="#rbg"/></svg>Ruel Guieb Badua</a><p>IT professional and software and web developer. Builder of LeurCast.</p></div>
       <div><h4>Explore</h4><ul id="flinks"></ul></div>
       <div><h4>Projects</h4><ul id="fproj"></ul></div>
     </div>
@@ -501,7 +502,7 @@ const CONFIG = {
   social: [                              // leave url '' to hide a link
     ['GitHub', '', 'github'], ['LinkedIn', '', 'linkedin'], ['Facebook', '', 'facebook']
   ],
-  cuedeckUrl: 'https://cuedeck.badua.uk'
+  leurcastUrl: 'https://leurcast.badua.uk/'
 }
 // Project groups. Each project: [status, statusColour, title, description, tags, websiteUrl, icon, thumbnailKind]
 // When websiteUrl is '' the button says "Request a demo" and opens the contact form.
@@ -510,10 +511,10 @@ const GROUPS = [
     ['Active development', 'orange', 'RGB Digital Signage', 'Digital signage for screens around a building: announcements, media and messages managed from one place and shown on every display.', ['Web', 'Displays', 'Scheduling'], '', 'tv', 'sign'],
     ['Active development', 'orange', 'WorkHub', 'One internal portal for IT access requests, inventory and HR requisitions: staff submit, approvers act, and IT keeps track of every asset.', ['Web app', 'IT access', 'Inventory', 'HR'], '', 'clipboard', 'hub']
   ]],
-  ['Inside the CueDeck platform', 'layers', [
-    ['Built', 'blue', 'CueDeck Licence Tool', 'The issuing side of CueDeck licensing: issue, release, verify and list licences from the command line, with a seat ledger. Licences are signed with Ed25519 and checked by the app fully offline.', ['Node.js', 'Ed25519', 'CLI'], 'https://cuedeck.badua.uk', 'key', 'lic'],
-    ['Built', 'blue', 'CueDeck Phone Remote', 'Any phone on the church Wi-Fi becomes a remote: next and previous cue, black screen and the run sheet in hand, protected with a PIN. Pro adds users with their own codes and roles.', ['JavaScript', 'WebSocket', 'Mobile'], 'https://cuedeck.badua.uk', 'phone', 'remote'],
-    ['Next', 'orange', 'CueDeck Online Shop', 'A store that issues CueDeck licences automatically and lets churches move a seat to a new computer themselves. The app side is already built and stays the same.', ['Payments', 'Licensing', 'Web'], 'https://cuedeck.badua.uk', 'cart', 'shop']
+  ['Inside the LeurCast platform', 'layers', [
+    ['Built', 'blue', 'LeurCast Licence Tool', 'The issuing side of LeurCast licensing: issue, release, verify and list licences from the command line, with a seat ledger. Licences are signed with Ed25519 and checked by the app fully offline.', ['Node.js', 'Ed25519', 'CLI'], 'https://leurcast.badua.uk/', 'key', 'lic'],
+    ['Built', 'blue', 'LeurCast Phone Remote', 'Any phone on the church Wi-Fi becomes a remote: next and previous cue, black screen and the run sheet in hand, protected with a PIN. Pro adds users with their own codes and roles.', ['JavaScript', 'WebSocket', 'Mobile'], 'https://leurcast.badua.uk/', 'phone', 'remote'],
+    ['Next', 'orange', 'LeurCast Online Shop', 'A store that issues LeurCast licences automatically and lets churches move a seat to a new computer themselves. The app side is already built and stays the same.', ['Payments', 'Licensing', 'Web'], 'https://leurcast.badua.uk/', 'cart', 'shop']
   ]]
 ]
 // Skills: [name, category]. Logos come from js/logos.js; names without one get an icon.
@@ -525,16 +526,16 @@ const SKILLS = [
 ]
 // Timeline: [when, role, place, description, isCurrent, icon]
 const TIMELINE = [
-  ['Now', 'Software and Web Developer', 'Independent, building CueDeck, RGB Digital Signage, WorkHub: IT Access, Inventory and HR Requisition', 'Designing and building CueDeck end to end: desktop app, multi-screen output, phone remote, offline licensing and the issuing tool.', true, 'code'],
+  ['Now', 'Software and Web Developer', 'Independent, building LeurCast, RGB Digital Signage, WorkHub: IT Access, Inventory and HR Requisition', 'Designing and building LeurCast end to end: desktop app, multi-screen output, phone remote, offline licensing and the issuing tool.', true, 'code'],
   ['Earlier', 'Information Technology', 'IT support and systems', 'Hands-on IT work with users, computers and networks: the grounding for software that people can run without calling for help.', false, 'server']
 ]
-// CueDeck screenshots in img/: [file, title, caption]
+// LeurCast screenshots in img/: [file, title, caption]
 const SHOTS = [
-  ['cuedeck-live.webp', 'Going live', 'Service mode with a countdown on the audience screen: the live preview on the right, the elapsed timer, Up next, and End Live, Freeze and Black screen within reach.'],
-  ['cuedeck-service.webp', 'Service order', 'A saved Saturday service: the order on the left, the selected slide in the middle, run sheet, chord charts and sermon notes one click away.'],
-  ['cuedeck-songs.webp', 'Songs and arrangements', 'Slides grouped by verse and chorus, saved arrangements per service, and a Lyrics or Chords switch for the stage display.'],
-  ['cuedeck-bible.webp', 'Bible', 'Books, chapters and verses side by side, here in Magandang Balita Biblia. Click a verse to send it; Ctrl and Shift pick several.'],
-  ['cuedeck-countdown.webp', 'Countdown screen', 'One of the built-in countdown designs, full screen on the audience output before the service starts.']
+  ['leurcast-service.webp', 'Service order', 'A saved Saturday service: seven items in order, the selected slide live, and the run sheet, chord charts and sermon notes one click away.'],
+  ['leurcast-countdown.webp', 'Countdown designer', 'Ready-made animated countdowns and your own designs, with a live preview, Go Live, Pause and Reset, and Add to a service.'],
+  ['leurcast-bible.webp', 'Bible', 'Books, chapters and verses side by side, here in the NIV. Click a verse to send it; Ctrl and Shift pick several.'],
+  ['leurcast-songs.webp', 'Songs and arrangements', 'Slides grouped by verse and chorus, lines per slide, saved arrangements, and a Lyrics or Chords switch for the stage display.'],
+  ['leurcast-live.webp', 'Going live', 'A countdown background live on the audience screen: the live preview on the right, the elapsed timer, Up next, and End Live, Freeze and Black screen within reach.']
 ]
 /* ===== END OF CONTENT ===== */
 
@@ -590,10 +591,10 @@ matchMedia('(min-width: 961px)').addEventListener('change', (e) => { if (e.match
 
 /* hero */
 $('chips').innerHTML = [['JavaScript', 'code'], ['Node.js', 'server'], ['Electron', 'monitor'], ['Desktop apps', 'grid'], ['IT support', 'headset'], ['Offline-first', 'wifi']].map(([t, i]) => `<li>${ic(i)}${esc(t)}</li>`).join('')
-const STATS = [['layers', '#4ea6ef', 3, 'CueDeck plans: Free, Pro and Studio'], ['wifi', '#5fd08a', 0, 'internet needed to run or activate it'], ['grid', '#f08a4b', 10, 'modules, from songs to streaming'], ['rocket', '#b48cf2', 3, 'products in active development']]
+const STATS = [['layers', '#4ea6ef', 3, 'LeurCast plans: Free, Pro and Studio'], ['wifi', '#5fd08a', 0, 'internet needed to run or activate it'], ['grid', '#f08a4b', 10, 'modules, from songs to streaming'], ['rocket', '#b48cf2', 3, 'products in active development']]
 $('stats').innerHTML = STATS.map(([i, c, n, t], k) => `<div class="rv" style="--d:${0.05 * k}s">${ic(i).replace('class="ic ', `style="--c:${c}" class="ic `)}<b data-n="${n}">${n}</b><span>${esc(t)}</span></div>`).join('')
 
-/* CueDeck sample service */
+/* LeurCast sample service */
 const CUES = [
   ['09:58', 'Countdown', 'Service starts', 'Welcome!<small>Service begins in 2 minutes</small>', 'Let us worship together', 'Band: intro on G'],
   ['10:00', 'Welcome', 'Announcements', 'Let us worship together<small>Grace Fellowship</small>', 'Great is Thy faithfulness', 'Pastor: welcome, 2 min'],
@@ -619,7 +620,7 @@ let si = 0, tab = 'scr', auto = !still
 const setCount = () => { $('tcnt').textContent = tab === 'scr' ? `Screen ${si + 1} of ${SHOTS.length}` : 'Sample service' }
 const drawShot = () => {
   const [f, t, c] = SHOTS[si], im = $('simg')
-  const swap = () => { im.src = 'img/' + f; im.alt = 'CueDeck: ' + t; im.classList.remove('fade') }
+  const swap = () => { im.src = 'img/' + f; im.alt = 'LeurCast: ' + t; im.classList.remove('fade') }
   if (still || !im.complete) swap(); else { im.classList.add('fade'); setTimeout(swap, 220) }
   $('sbtn').dataset.i = si
   $('stxt').innerHTML = `<b>${esc(t)}</b>${esc(c)}`
@@ -664,8 +665,8 @@ const card = ([st, sc, t, d, tags, url, icn, th], k) => {
   return `<article class="card rv" style="--d:${0.08 * k}s"><div class="thumb">${thumbs[th] || ''}</div><div class="txt"><div class="ptop"><span class="plogo" style="--c1:${c1};--c2:${c2}">${ic(icn)}</span><div><span class="status" style="--c:${col[sc] || col.blue}">${esc(st)}</span><h3>${esc(t)}</h3></div></div><p>${esc(d)}</p><ul class="tags">${tags.map((g) => `<li>#${esc(g)}</li>`).join('')}</ul><div class="acts">${go}</div></div></article>`
 }
 $('groups').innerHTML = GROUPS.map(([g, gi, items]) => `<h3 class="grp rv">${ic(gi)}${esc(g)}</h3><div class="cards">${items.map(card).join('')}</div>`).join('')
-$('fproj').innerHTML = [['CueDeck', CONFIG.cuedeckUrl]].concat(GROUPS[0][2].map((p) => [p[2], p[5]])).map(([t, u]) => `<li><a href="${u ? esc(u) : '#work'}"${u ? ' target="_blank" rel="noopener"' : ''}>${ic(u ? 'ext' : 'arrow')}${esc(t)}</a></li>`).join('')
-if (CONFIG.cuedeckUrl) $('cuedeck-link').href = CONFIG.cuedeckUrl
+$('fproj').innerHTML = [['LeurCast', CONFIG.leurcastUrl]].concat(GROUPS[0][2].map((p) => [p[2], p[5]])).map(([t, u]) => `<li><a href="${u ? esc(u) : '#work'}"${u ? ' target="_blank" rel="noopener"' : ''}>${ic(u ? 'ext' : 'arrow')}${esc(t)}</a></li>`).join('')
+if (CONFIG.leurcastUrl) $('leurcast-link').href = CONFIG.leurcastUrl
 
 /* skills with real logos */
 const LOGOS = window.LOGOS || {}
@@ -711,7 +712,7 @@ $('form').addEventListener('submit', (e) => {
 /* lightbox */
 const zoom = $('zoom')
 let zi = 0
-const zshow = (i) => { zi = (i + SHOTS.length) % SHOTS.length; const [f, t, c] = SHOTS[zi]; $('zimg').src = 'img/' + f; $('zimg').alt = 'CueDeck: ' + t; $('zcap').textContent = `${t}. ${c}` }
+const zshow = (i) => { zi = (i + SHOTS.length) % SHOTS.length; const [f, t, c] = SHOTS[zi]; $('zimg').src = 'img/' + f; $('zimg').alt = 'LeurCast: ' + t; $('zcap').textContent = `${t}. ${c}` }
 document.addEventListener('click', (e) => { const b = e.target.closest('.shot'); if (!b) return; zshow(+b.dataset.i); if (zoom.showModal) zoom.showModal() })
 $('zclose').addEventListener('click', () => zoom.close())
 $('zprev').addEventListener('click', () => zshow(zi - 1))
